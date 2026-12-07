@@ -1,0 +1,30 @@
+{
+  "casoCapaz": {
+    "productName": "Eje cilíndrico de precisión M10",
+    "productUnit": "mm",
+    "productDesc": "Diámetro exterior medido en torno CNC Estación 2 (lote piloto de 20 piezas).",
+    "li": 9.90,
+    "vo": 10.00,
+    "ls": 10.10,
+    "measurements": [
+      10.01, 9.99, 10.00, 10.02, 9.98,
+      10.01, 10.00, 9.99, 10.01, 10.02,
+      9.98, 10.00, 10.01, 9.99, 10.00,
+      10.02, 9.99, 10.01, 10.00, 9.98
+    ]
+  },
+  "casoNoConforme": {
+    "productName": "Envase termoformado 250 ml",
+    "productUnit": "g",
+    "productDesc": "Control de masa neta en línea de llenado automático turno mañana.",
+    "li": 245,
+    "vo": 250,
+    "ls": 255,
+    "measurements": [
+      251.2, 253.8, 254.9, 256.1, 252.4,
+      249.5, 254.2, 255.4, 251.8, 253.0,
+      252.7, 254.6, 250.9, 253.5, 255.8,
+      252.1, 248.9, 254.0, 253.3, 261.5
+    ]
+  }
+}

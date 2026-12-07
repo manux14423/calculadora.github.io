@@ -1,0 +1,262 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 5851 >>
+stream
+q 0.075 0.161 0.294 rg 0.00 777.89 595.28 64.00 re f Q
+BT /F2 13.5 Tf 1.000 1.000 1.000 rg 40.00 813.89 Td (INFORME DE CONTROL ESTAD\315STICO DE PROCESO \(CEP\)) Tj ET
+BT /F1 9.0 Tf 0.850 0.900 0.980 rg 40.00 795.89 Td (An\341lisis de Capacidad y Conformidad  |  Generado: 7/12/2026, 18:24:56) Tj ET
+BT /F2 11.0 Tf 0.118 0.294 0.561 rg 40.00 757.89 Td (1. Identificaci\363n del Producto o Servicio) Tj ET
+q 0.973 0.980 0.988 rg 40.00 693.89 515.28 56.00 re f Q
+q 0.70 w 0.820 0.860 0.920 RG 40.00 693.89 515.28 56.00 re S Q
+BT /F2 9.5 Tf 0.090 0.130 0.210 rg 50.00 733.89 Td (Producto / Servicio: Eje cil\355ndrico de precisi\363n M10) Tj ET
+BT /F2 9.5 Tf 0.090 0.130 0.210 rg 405.00 733.89 Td (Unidad de medida: mm) Tj ET
+BT /F2 9.0 Tf 0.320 0.380 0.480 rg 50.00 717.89 Td (Descripci\363n:) Tj ET
+BT /F1 9.0 Tf 0.090 0.130 0.210 rg 112.00 717.89 Td (Di\341metro exterior medido en torno CNC Estaci\363n 2 \(lote piloto de 20 piezas\).) Tj ET
+BT /F2 11.0 Tf 0.118 0.294 0.561 rg 40.00 677.89 Td (2. Especificaciones T\351cnicas) Tj ET
+q 0.973 0.980 0.988 rg 40.00 631.89 515.28 38.00 re f Q
+q 0.70 w 0.820 0.860 0.920 RG 40.00 631.89 515.28 38.00 re S Q
+BT /F1 8.0 Tf 0.320 0.380 0.480 rg 48.00 656.89 Td (L\355mite Inferior \(LI\)) Tj ET
+BT /F2 10.0 Tf 0.090 0.130 0.210 rg 48.00 641.89 Td (9.9 mm) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 168.82 669.89 m 168.82 631.89 l S Q
+BT /F1 8.0 Tf 0.320 0.380 0.480 rg 176.82 656.89 Td (Valor Objetivo \(VO\)) Tj ET
+BT /F2 10.0 Tf 0.090 0.130 0.210 rg 176.82 641.89 Td (10 mm) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 297.64 669.89 m 297.64 631.89 l S Q
+BT /F1 8.0 Tf 0.320 0.380 0.480 rg 305.64 656.89 Td (L\355mite Superior \(LS\)) Tj ET
+BT /F2 10.0 Tf 0.090 0.130 0.210 rg 305.64 641.89 Td (10.1 mm) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 426.46 669.89 m 426.46 631.89 l S Q
+BT /F1 8.0 Tf 0.320 0.380 0.480 rg 434.46 656.89 Td (Tolerancia \(LS - LI\)) Tj ET
+BT /F2 10.0 Tf 0.090 0.130 0.210 rg 434.46 641.89 Td (0.2 mm) Tj ET
+BT /F2 11.0 Tf 0.118 0.294 0.561 rg 40.00 615.89 Td (3. Resultados Estad\355sticos e \315ndices de Capacidad) Tj ET
+q 0.70 w 0.820 0.860 0.920 RG 40.00 505.89 515.28 102.00 re S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 48.00 595.89 Td (Tama\361o de muestra \(n\)) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 48.00 581.89 Td (20 mediciones) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 168.82 607.89 m 168.82 573.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 176.82 595.89 Td (Media muestral \(x_bar\)) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 176.82 581.89 Td (10.0005 mm) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 297.64 607.89 m 297.64 573.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 305.64 595.89 Td (Desv. est\341ndar \(s\)) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 305.64 581.89 Td (0.0132 mm) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 426.46 607.89 m 426.46 573.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 434.46 595.89 Td (Variabilidad \(6sigma\)) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 434.46 581.89 Td (0.079 mm) Tj ET
+q 0.941 0.965 1.000 rg 40.50 540.39 514.28 33.00 re f Q
+q 0.60 w 0.850 0.880 0.930 RG 40.00 573.89 m 555.28 573.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 48.00 561.89 Td (Cp \(Capacidad potencial\)) Tj ET
+BT /F2 9.8 Tf 0.118 0.294 0.561 rg 48.00 547.89 Td (2.5312) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 168.82 573.89 m 168.82 539.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 176.82 561.89 Td (Cpl \(Capacidad inferior\)) Tj ET
+BT /F2 9.8 Tf 0.118 0.294 0.561 rg 176.82 547.89 Td (2.5439) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 297.64 573.89 m 297.64 539.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 305.64 561.89 Td (Cpu \(Capacidad superior\)) Tj ET
+BT /F2 9.8 Tf 0.118 0.294 0.561 rg 305.64 547.89 Td (2.5186) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 426.46 573.89 m 426.46 539.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 434.46 561.89 Td (Cpm \(\315ndice Taguchi\)) Tj ET
+BT /F2 9.8 Tf 0.118 0.294 0.561 rg 434.46 547.89 Td (2.5294) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 40.00 539.89 m 555.28 539.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 48.00 527.89 Td (Cpk = min\(Cpl, Cpu\)) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 48.00 513.89 Td (2.5186) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 168.82 539.89 m 168.82 505.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 176.82 527.89 Td (M\355nimo / M\341ximo) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 176.82 513.89 Td (9.98 / 10.02) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 297.64 539.89 m 297.64 505.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 305.64 527.89 Td (Mediana / IQR) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 305.64 513.89 Td (10 / 0.02) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 426.46 539.89 m 426.46 505.89 l S Q
+BT /F1 7.8 Tf 0.320 0.380 0.480 rg 434.46 527.89 Td (Fuera de especificaci\363n) Tj ET
+BT /F2 9.8 Tf 0.090 0.130 0.210 rg 434.46 513.89 Td (0 de 20) Tj ET
+BT /F2 11.0 Tf 0.118 0.294 0.561 rg 40.00 489.89 Td (4. Gr\341fico de Distribuci\363n \(Histograma y Curva Normal\)) Tj ET
+q 0.80 w 0.820 0.860 0.920 RG 40.00 301.89 515.28 180.00 re S Q
+BT /F1 10.0 Tf 0.400 0.450 0.520 rg 56.00 391.89 Td (Gr\341fico de distribuci\363n disponible en la vista web interactiva.) Tj ET
+q 0.925 0.992 0.953 rg 40.00 237.89 515.28 50.00 re f Q
+q 0.90 w 0.525 0.937 0.675 RG 40.00 237.89 515.28 50.00 re S Q
+BT /F2 9.5 Tf 0.082 0.502 0.239 rg 50.00 272.89 Td (Dictamen: CONFORME / PROCESO CAPAZ  \(Proceso capaz \(Cp >= 1.33\)\)) Tj ET
+BT /F1 8.8 Tf 0.090 0.130 0.210 rg 50.00 258.89 Td (El proceso es capaz y centrado \(Cp = 2.5312 >= 1.33, Cpk = 2.5186 >= 1.33\) y el 100% de) Tj ET
+BT /F1 8.8 Tf 0.090 0.130 0.210 rg 50.00 246.89 Td (las 20 mediciones cumple con las especificaciones.) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 40.00 34.00 m 555.28 34.00 l S Q
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 40.00 22.00 Td (Control Estad\355stico de Proceso \227 Eje cil\355ndrico de precisi\363n M10) Tj ET
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 503.28 22.00 Td (P\341gina 1 de 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 10021 >>
+stream
+q 0.075 0.161 0.294 rg 0.00 797.89 595.28 44.00 re f Q
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 40.00 814.89 Td (INFORME CEP \227 Eje cil\355ndrico de precisi\363n M10) Tj ET
+BT /F1 9.0 Tf 0.850 0.900 0.980 rg 325.28 814.89 Td (Conclusi\363n de Conformidad y Registro de Mediciones) Tj ET
+BT /F2 11.0 Tf 0.118 0.294 0.561 rg 40.00 775.89 Td (5. Evaluaci\363n de Conformidad y Acciones de Mejora) Tj ET
+q 0.925 0.992 0.953 rg 40.00 640.89 515.28 127.00 re f Q
+q 0.80 w 0.525 0.937 0.675 RG 40.00 640.89 515.28 127.00 re S Q
+BT /F2 10.0 Tf 0.082 0.502 0.239 rg 50.00 751.89 Td (Estado: CONFORME / PROCESO CAPAZ  |  Proceso capaz \(Cp >= 1.33\)) Tj ET
+BT /F1 8.8 Tf 0.090 0.130 0.210 rg 50.00 736.89 Td (La dispersi\363n natural \(6s\) cabe con holgura dentro de la banda de tolerancia. La media) Tj ET
+BT /F1 8.8 Tf 0.090 0.130 0.210 rg 50.00 724.89 Td (muestral \(x_bar = 10.0005 mm\) est\341 desplazada +0.0005 mm hacia LS respecto al objetivo \(VO = 10) Tj ET
+BT /F1 8.8 Tf 0.090 0.130 0.210 rg 50.00 712.89 Td (mm\). Cpl = 2.5439, Cpu = 2.5186, Cpm = 2.5294. Mediciones fuera de especificaci\363n: 0 \(0 <) Tj ET
+BT /F1 8.8 Tf 0.090 0.130 0.210 rg 50.00 700.89 Td (LI, 0 > LS\).) Tj ET
+BT /F2 9.0 Tf 0.150 0.200 0.300 rg 50.00 684.89 Td (Acciones recomendadas:) Tj ET
+BT /F1 8.5 Tf 0.090 0.130 0.210 rg 52.00 671.89 Td (1. Mantener el r\351gimen actual de control estad\355stico mediante muestreo peri\363dico y) Tj ET
+BT /F1 8.5 Tf 0.090 0.130 0.210 rg 52.00 660.39 Td (   verificaci\363n preventiva del centrado respecto a VO.) Tj ET
+BT /F2 11.0 Tf 0.118 0.294 0.561 rg 40.00 622.89 Td (6. Tabla de Mediciones Registradas \(n = 20, unidad: mm\)) Tj ET
+q 0.910 0.940 0.980 rg 40.00 596.89 251.64 18.00 re f Q
+q 0.70 w 0.800 0.840 0.900 RG 40.00 451.89 251.64 163.00 re S Q
+q 0.70 w 0.750 0.800 0.880 RG 40.00 596.89 m 291.64 596.89 l S Q
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 46.00 602.39 Td (#) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 602.39 Td (Valor \(mm\)) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 150.00 602.39 Td (Desv. VO) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 214.00 602.39 Td (Estado) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 40.00 582.39 m 291.64 582.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 586.09 Td (1) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 586.09 Td (10.01) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 586.09 Td (+0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 586.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 40.50 568.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 40.00 567.89 m 291.64 567.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 571.59 Td (2) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 571.59 Td (9.99) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 571.59 Td (-0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 571.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 40.00 553.39 m 291.64 553.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 557.09 Td (3) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 557.09 Td (10) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 557.09 Td (+0) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 557.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 40.50 539.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 40.00 538.89 m 291.64 538.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 542.59 Td (4) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 542.59 Td (10.02) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 542.59 Td (+0.02) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 542.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 40.00 524.39 m 291.64 524.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 528.09 Td (5) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 528.09 Td (9.98) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 528.09 Td (-0.02) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 528.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 40.50 510.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 40.00 509.89 m 291.64 509.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 513.59 Td (6) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 513.59 Td (10.01) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 513.59 Td (+0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 513.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 40.00 495.39 m 291.64 495.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 499.09 Td (7) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 499.09 Td (10) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 499.09 Td (+0) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 499.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 40.50 481.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 40.00 480.89 m 291.64 480.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 484.59 Td (8) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 484.59 Td (9.99) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 484.59 Td (-0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 484.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 40.00 466.39 m 291.64 466.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 470.09 Td (9) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 470.09 Td (10.01) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 470.09 Td (+0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 470.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 40.50 452.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 40.00 451.89 m 291.64 451.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 46.00 455.59 Td (10) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 72.00 455.59 Td (10.02) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 150.00 455.59 Td (+0.02) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 214.00 455.59 Td (OK) Tj ET
+q 0.910 0.940 0.980 rg 303.64 596.89 251.64 18.00 re f Q
+q 0.70 w 0.800 0.840 0.900 RG 303.64 451.89 251.64 163.00 re S Q
+q 0.70 w 0.750 0.800 0.880 RG 303.64 596.89 m 555.28 596.89 l S Q
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 309.64 602.39 Td (#) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 602.39 Td (Valor \(mm\)) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 413.64 602.39 Td (Desv. VO) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 477.64 602.39 Td (Estado) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 303.64 582.39 m 555.28 582.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 586.09 Td (11) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 586.09 Td (9.98) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 586.09 Td (-0.02) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 586.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 304.14 568.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 303.64 567.89 m 555.28 567.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 571.59 Td (12) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 571.59 Td (10) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 571.59 Td (+0) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 571.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 303.64 553.39 m 555.28 553.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 557.09 Td (13) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 557.09 Td (10.01) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 557.09 Td (+0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 557.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 304.14 539.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 303.64 538.89 m 555.28 538.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 542.59 Td (14) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 542.59 Td (9.99) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 542.59 Td (-0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 542.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 303.64 524.39 m 555.28 524.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 528.09 Td (15) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 528.09 Td (10) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 528.09 Td (+0) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 528.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 304.14 510.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 303.64 509.89 m 555.28 509.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 513.59 Td (16) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 513.59 Td (10.02) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 513.59 Td (+0.02) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 513.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 303.64 495.39 m 555.28 495.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 499.09 Td (17) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 499.09 Td (9.99) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 499.09 Td (-0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 499.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 304.14 481.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 303.64 480.89 m 555.28 480.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 484.59 Td (18) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 484.59 Td (10.01) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 484.59 Td (+0.01) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 484.59 Td (OK) Tj ET
+q 0.40 w 0.910 0.930 0.960 RG 303.64 466.39 m 555.28 466.39 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 470.09 Td (19) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 470.09 Td (10) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 470.09 Td (+0) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 470.09 Td (OK) Tj ET
+q 0.980 0.988 0.996 rg 304.14 452.39 250.64 14.00 re f Q
+q 0.40 w 0.910 0.930 0.960 RG 303.64 451.89 m 555.28 451.89 l S Q
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 309.64 455.59 Td (20) Tj ET
+BT /F2 8.0 Tf 0.090 0.130 0.210 rg 335.64 455.59 Td (9.98) Tj ET
+BT /F1 8.0 Tf 0.090 0.130 0.210 rg 413.64 455.59 Td (-0.02) Tj ET
+BT /F2 7.6 Tf 0.082 0.502 0.239 rg 477.64 455.59 Td (OK) Tj ET
+BT /F1 7.5 Tf 0.420 0.480 0.560 rg 40.00 50.00 Td (F\363rmulas: Cp = \(LS-LI\)/\(6s\) | Cpl = \(x_bar-LI\)/\(3s\) | Cpu = \(LS-x_bar\)/\(3s\) | Cpm = \(LS-LI\)/\(6*sqrt\(s^2+\(x_bar-VO\)^2\)\)) Tj ET
+q 0.60 w 0.850 0.880 0.930 RG 40.00 34.00 m 555.28 34.00 l S Q
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 40.00 22.00 Td (Criterio de referencia: Cp >= 1.33 Capaz | 1.00 <= Cp < 1.33 Aceptable | Cp < 1.00 No capaz) Tj ET
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 503.28 22.00 Td (P\341gina 2 de 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >>  >> /Contents 5 0 R >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000006229 00000 n 
+0000016303 00000 n 
+0000016446 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+16588
+%%EOF

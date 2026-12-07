@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e3a5f" />
+  <meta
+    name="description"
+    content="Control Estadístico de Proceso (CEP): cálculo de capacidad Cp, Cpl, Cpu, Cpm, evaluación de conformidad, histograma con curva normal e informe PDF offline."
+  />
+  <title>CEP — Control Estadístico de Proceso (Capacidad y Conformidad)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 25 C8 25, 11 7, 16 7 C21 7, 24 25, 29 25" stroke-linecap="round" />
+            <line x1="6" y1="5" x2="6" y2="27" stroke-dasharray="2 2" />
+            <line x1="26" y1="5" x2="26" y2="27" stroke-dasharray="2 2" />
+            <line x1="2" y1="26" x2="30" y2="26" />
+          </svg>
+        </div>
+        <div>
+          <h1>Control Estadístico de Proceso (CEP)</h1>
+          <p class="subtitle">Análisis de Capacidad, Conformidad e Informe PDF (Online / Offline)</p>
+        </div>
+      </div>
+
+      <div class="header-status">
+        <span id="network-badge" class="status-pill online" title="Estado de conectividad del navegador">
+          <span class="dot"></span>
+          <span id="network-text">En línea</span>
+        </span>
+        <span id="sw-badge" class="status-pill neutral" title="Estado del caché offline (Service Worker)">
+          <span id="sw-text">Caché offline: verificando...</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <!-- Panel izquierdo: Entrada de datos -->
+    <section class="panel input-panel" aria-labelledby="titulo-entrada">
+      <div class="panel-header">
+        <h2 id="titulo-entrada">1. Datos de Entrada</h2>
+        <div class="quick-actions">
+          <button type="button" id="btn-ejemplo-capaz" class="btn btn-ghost btn-sm" title="Cargar ejemplo de proceso capaz (n=20)">
+            Ejemplo Capaz (n=20)
+          </button>
+          <button type="button" id="btn-ejemplo-no-conforme" class="btn btn-ghost btn-sm" title="Cargar ejemplo de proceso no conforme (n=20)">
+            Ejemplo No Conforme (n=20)
+          </button>
+        </div>
+      </div>
+
+      <form id="cep-form" novalidate>
+        <!-- Bloque A: Producto o servicio -->
+        <fieldset class="card-section">
+          <legend>Producto o Servicio</legend>
+          <div class="form-grid">
+            <div class="form-field span-2">
+              <label for="product-name">Nombre del producto / servicio <span class="req">*</span></label>
+              <input
+                type="text"
+                id="product-name"
+                name="productName"
+                placeholder="Ej. Eje cilíndrico de precisión M10"
+                maxlength="100"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="product-unit">Unidad de medida <span class="req">*</span></label>
+              <input
+                type="text"
+                id="product-unit"
+                name="productUnit"
+                placeholder="Ej. mm, g, ms, %"
+                maxlength="20"
+                value="mm"
+                required
+              />
+            </div>
+
+            <div class="form-field span-3">
+              <label for="product-desc">Descripción / Proceso evaluado</label>
+              <textarea
+                id="product-desc"
+                name="productDesc"
+                rows="2"
+                maxlength="300"
+                placeholder="Ej. Diámetro exterior medido en la estación de torneado CNC N° 2."
+              ></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Bloque B: Especificaciones -->
+        <fieldset class="card-section">
+          <legend>Especificaciones Técnicas (<span class="mono">LI &lt; VO &lt; LS</span>)</legend>
+          <div class="specs-grid">
+            <div class="form-field">
+              <label for="spec-li">Límite Inferior (<span class="mono">LI</span>) <span class="req">*</span></label>
+              <input type="number" id="spec-li" name="specLi" step="any" placeholder="Ej. 9.90" required />
+            </div>
+            <div class="form-field">
+              <label for="spec-vo">Valor Objetivo (<span class="mono">VO</span>) <span class="req">*</span></label>
+              <input type="number" id="spec-vo" name="specVo" step="any" placeholder="Ej. 10.00" required />
+            </div>
+            <div class="form-field">
+              <label for="spec-ls">Límite Superior (<span class="mono">LS</span>) <span class="req">*</span></label>
+              <input type="number" id="spec-ls" name="specLs" step="any" placeholder="Ej. 10.10" required />
+            </div>
+          </div>
+          <p class="helper-text" id="tolerance-preview">Tolerancia (LS - LI): —</p>
+        </fieldset>
+
+        <!-- Bloque C: Mediciones -->
+        <fieldset class="card-section">
+          <legend>
+            Mediciones Numéricas
+            <span id="count-badge" class="count-badge invalid">0 / 40 (mín. 10)</span>
+          </legend>
+
+          <div class="mode-switch" role="tablist" aria-label="Modo de ingreso de mediciones">
+            <button
+              type="button"
+              id="tab-text-mode"
+              class="mode-btn active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-text-mode"
+            >
+              Texto separado (comas / espacios)
+            </button>
+            <button
+              type="button"
+              id="tab-fields-mode"
+              class="mode-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-fields-mode"
+            >
+              Lista de campos individuales
+            </button>
+          </div>
+
+          <!-- Modo Texto -->
+          <div id="panel-text-mode" class="mode-panel" role="tabpanel" aria-labelledby="tab-text-mode">
+            <label for="measurements-text" class="sr-only">Ingrese entre 10 y 40 mediciones</label>
+            <textarea
+              id="measurements-text"
+              rows="5"
+              placeholder="Pegue o escriba entre 10 y 40 valores numéricos (use punto '.' para decimales), separados por comas, espacios o saltos de línea.&#10;Ej: 10.01, 9.99, 10.02, 10.00, 9.98, 10.01, 10.03, 9.97, 10.00, 10.02"
+            ></textarea>
+            <p class="helper-text">
+              Separe los valores con coma (<code>,</code>), espacio, punto y coma (<code>;</code>) o salto de línea. Use punto (<code>.</code>) como separador decimal.
+            </p>
+          </div>
+
+          <!-- Modo Campos Individuales -->
+          <div id="panel-fields-mode" class="mode-panel hidden" role="tabpanel" aria-labelledby="tab-fields-mode">
+            <div class="fields-toolbar">
+              <button type="button" id="btn-add-field" class="btn btn-secondary btn-sm">+ Agregar medición</button>
+              <button type="button" id="btn-add-five-fields" class="btn btn-ghost btn-sm">+ 5 campos</button>
+              <span class="helper-text inline">Rango permitido: 10 a 40 campos</span>
+            </div>
+            <div id="measurement-fields-list" class="fields-grid"></div>
+          </div>
+
+          <!-- Tabla resumen de datos ingresados -->
+          <div class="data-preview-wrap">
+            <div class="data-preview-header">
+              <span>Vista previa de mediciones ingresadas</span>
+              <span id="preview-status" class="helper-text">Sin datos</span>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table" id="input-preview-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Valor</th>
+                    <th>Desv. vs VO</th>
+                    <th>Estado especificación</th>
+                  </tr>
+                </thead>
+                <tbody id="input-preview-tbody">
+                  <tr>
+                    <td colspan="4" class="empty-cell">Ingrese mediciones para visualizar la lista.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Mensajes de validación y atípicos -->
+        <div id="validation-errors" class="alert alert-error hidden" role="alert"></div>
+        <div id="outlier-warnings" class="alert alert-warning hidden" role="status"></div>
+
+        <!-- Botones principales -->
+        <div class="form-actions">
+          <button type="submit" id="btn-calcular" class="btn btn-primary">
+            Calcular Capacidad y Conformidad
+          </button>
+          <button type="button" id="btn-limpiar" class="btn btn-danger-outline">
+            Limpiar
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Panel derecho: Resultados, Gráfico e Informe PDF -->
+    <section class="panel results-panel" aria-labelledby="titulo-resultados">
+      <div class="panel-header">
+        <h2 id="titulo-resultados">2. Resultados, Distribución e Informe</h2>
+        <button type="button" id="btn-pdf" class="btn btn-accent" disabled>
+          Descargar Informe PDF
+        </button>
+      </div>
+
+      <!-- Estado inicial antes de calcular -->
+      <div id="empty-results" class="empty-state">
+        <div class="empty-icon" aria-hidden="true">📊</div>
+        <h3>Aún no hay cálculos ejecutados</h3>
+        <p>
+          Complete los datos del producto, las especificaciones (<code>LI &lt; VO &lt; LS</code>) y entre
+          <strong>10 y 40 mediciones</strong>, luego presione <strong>Calcular</strong>.
+        </p>
+        <p class="helper-text">
+          También puede usar los botones de <em>Ejemplo Capaz</em> o <em>Ejemplo No Conforme</em> arriba a la izquierda para probar de inmediato.
+        </p>
+      </div>
+
+      <!-- Contenedor de resultados -->
+      <div id="results-content" class="hidden">
+        <!-- Tarjeta de veredicto de conformidad -->
+        <div id="conformity-card" class="conformity-card">
+          <div class="conformity-header">
+            <span id="conformity-badge" class="verdict-badge">—</span>
+            <span id="conformity-cp-level" class="cp-level-tag">—</span>
+          </div>
+          <p id="conformity-summary" class="conformity-summary"></p>
+          <div id="conformity-details" class="conformity-details"></div>
+          <div id="improvement-box" class="improvement-box hidden">
+            <h4>Acciones de mejora recomendadas</h4>
+            <ul id="improvement-list"></ul>
+          </div>
+        </div>
+
+        <!-- Estadígrafos básicos -->
+        <div class="metrics-group">
+          <h3>Estadígrafos de la Muestra</h3>
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Tamaño (<span class="mono">n</span>)</span>
+              <strong class="kpi-value" id="res-n">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Media muestral (<span class="mono">x̄</span>)</span>
+              <strong class="kpi-value" id="res-mean">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Desv. estándar (<span class="mono">s</span>)</span>
+              <strong class="kpi-value" id="res-sd">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Variabilidad (<span class="mono">6σ</span>)</span>
+              <strong class="kpi-value" id="res-6s">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Mínimo / Máximo</span>
+              <strong class="kpi-value small" id="res-minmax">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Fuera de especificación</span>
+              <strong class="kpi-value small" id="res-oos">—</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Índices de Capacidad -->
+        <div class="metrics-group">
+          <h3>Índices de Capacidad del Proceso</h3>
+          <div class="kpi-grid kpi-indices">
+            <div class="kpi-card highlight">
+              <span class="kpi-label"><span class="mono">Cp</span> (Capacidad potencial)</span>
+              <strong class="kpi-value" id="res-cp">—</strong>
+              <span class="kpi-sub" id="res-cp-note">—</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label"><span class="mono">Cpl</span> (Capacidad inferior)</span>
+              <strong class="kpi-value" id="res-cpl">—</strong>
+              <span class="kpi-sub">Centrado hacia LI</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label"><span class="mono">Cpu</span> (Capacidad superior)</span>
+              <strong class="kpi-value" id="res-cpu">—</strong>
+              <span class="kpi-sub">Centrado hacia LS</span>
+            </div>
+            <div class="kpi-card highlight">
+              <span class="kpi-label"><span class="mono">Cpm</span> (Índice de Taguchi)</span>
+              <strong class="kpi-value" id="res-cpm">—</strong>
+              <span class="kpi-sub">Proximidad a VO</span>
+            </div>
+          </div>
+          <p class="helper-text formula-bar">
+            Referencia auxiliar: <span class="mono">Cpk = min(Cpl, Cpu) = <strong id="res-cpk">—</strong></span>
+            &nbsp;|&nbsp; Criterio: <span class="mono">Cp ≥ 1.33</span> Capaz · <span class="mono">1.00 ≤ Cp &lt; 1.33</span> Aceptable · <span class="mono">Cp &lt; 1.00</span> No capaz.
+          </p>
+        </div>
+
+        <!-- Gráfico de distribución -->
+        <div class="chart-section">
+          <div class="chart-header">
+            <h3>Gráfico de Distribución (Histograma y Curva Normal)</h3>
+            <span class="helper-text">Marcadores: LI, VO, LS y media x̄</span>
+          </div>
+          <div class="canvas-wrapper">
+            <canvas id="distribution-chart" width="840" height="440" aria-label="Histograma de mediciones y curva normal ajustada con límites de especificación"></canvas>
+          </div>
+        </div>
+
+        <!-- Resumen de atípicos si existen -->
+        <div id="results-outliers-box" class="alert alert-warning hidden"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <span>Control Estadístico de Proceso (CEP) — Funciona 100% local y sin conexión tras la primera carga.</span>
+      <span class="mono">HTML5 · CSS3 · JS Puro · Service Worker · PDF Nativo</span>
+    </div>
+  </footer>
+
+  <!-- Scripts locales en orden de dependencia (sin CDN externos) -->
+  <script src="./js/stats.js"></script>
+  <script src="./js/chart.js"></script>
+  <script src="./js/pdf-export.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

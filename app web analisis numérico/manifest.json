@@ -1,0 +1,10 @@
+{
+  "name": "CEP Capacidad y Conformidad",
+  "short_name": "CEP Capacidad",
+  "description": "Aplicación offline y online para Control Estadístico de Proceso (Cp, Cpl, Cpu, Cpm, conformidad, gráfico e informe PDF).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1e3a5f",
+  "lang": "es"
+}
